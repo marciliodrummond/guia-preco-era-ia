@@ -1,0 +1,3 @@
+# Preço na Era da IA
+
+Guia educacional sobre governança prática de IA.
